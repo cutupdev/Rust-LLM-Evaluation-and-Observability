@@ -1,0 +1,5 @@
+$ErrorActionPreference = "Stop"
+Write-Host "Start Postgres and Redis first, then:"
+Write-Host "  cargo run -p api"
+Write-Host "  cargo run -p worker"
+Write-Host "  cd dashboard; npm run dev"

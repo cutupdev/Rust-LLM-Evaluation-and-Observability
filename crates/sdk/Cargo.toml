@@ -1,0 +1,33 @@
+[package]
+name = "sdk"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+chrono.workspace = true
+domain.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+
+[[example]]
+name = "basic_instrumentation"
+path = "../../examples/basic_instrumentation.rs"
+
+[[example]]
+name = "rag_evaluation"
+path = "../../examples/rag_evaluation.rs"
+
+[[example]]
+name = "agent_tool_tracing"
+path = "../../examples/agent_tool_tracing.rs"
+
+[[example]]
+name = "batch_dataset_evaluation"
+path = "../../examples/batch_dataset_evaluation.rs"
