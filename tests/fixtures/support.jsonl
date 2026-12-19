@@ -1,0 +1,2 @@
+{"input":"How do I reset my password?","expected_output":"Use the reset link on the sign-in page.","reference_context":"Password resets are sent from the sign-in page.","metadata":{"synthetic":true}}
+{"input":"Where is my invoice?","expected_output":"Invoices are listed under Billing.","reference_context":"Billing history is available in account settings.","metadata":{"synthetic":true}}

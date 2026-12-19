@@ -1,0 +1,21 @@
+import type { Metadata } from "next";
+import "./globals.css";
+import { Providers } from "./providers";
+import { Shell } from "@/components/shell";
+
+export const metadata: Metadata = {
+  title: "LLM Evaluation & Observability",
+  description: "Evaluate, trace, and monitor LLM applications",
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <body>
+        <Providers>
+          <Shell>{children}</Shell>
+        </Providers>
+      </body>
+    </html>
+  );
+}

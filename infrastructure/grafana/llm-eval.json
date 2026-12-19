@@ -1,0 +1,15 @@
+{
+  "title": "LLM Evaluation Platform",
+  "panels": [
+    {
+      "type": "timeseries",
+      "title": "HTTP requests",
+      "targets": [{ "expr": "rate(http_requests_total[5m])" }]
+    },
+    {
+      "type": "timeseries",
+      "title": "Evaluation queue depth",
+      "targets": [{ "expr": "evaluation_queue_depth" }]
+    }
+  ]
+}
