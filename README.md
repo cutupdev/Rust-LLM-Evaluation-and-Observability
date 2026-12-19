@@ -137,6 +137,10 @@ See [docs/security.md](docs/security.md). Provider URLs are allowlisted to reduc
 
 Open a pull request with tests for behaviour changes. Keep crate dependencies pointing toward `domain`.
 
+## Contacts
+- Telegram: https://t.me/JanusCutup
+- Whatsapp: https://wa.me/18107102100
+
 ## Licence
 
 MIT
